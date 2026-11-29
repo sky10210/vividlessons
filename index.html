@@ -4,14 +4,14 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<title>Vivid Lessons | Interactive Lessons for Modern Classrooms</title>
+<title>High School Personal Finance Lessons | Vivid Lessons</title>
 
-<meta name="description" content="Vivid Lessons is a premium catalog of interactive classroom materials for business, personal finance, marketing, current events, projects, worksheets, and modern student learning." />
+<meta name="description" content="Explore interactive high school personal finance lessons on budgeting, credit, insurance and everyday money decisions. Try three free classroom previews." />
 <meta name="keywords" content="interactive lessons, modern classroom materials, personal finance curriculum, business education lessons, AP business, current events lessons, marketing lessons, teacher resources, student modules, classroom activities, high school business curriculum" />
 <meta name="author" content="Vivid Lessons" />
 
-<meta property="og:title" content="Vivid Lessons | Interactive Lessons for Modern Classrooms" />
-<meta property="og:description" content="Less planning. More learning. Real-world money decisions students can practice. Business, finance, current events, and career-ready lessons students can actually interact and engage with." />
+<meta property="og:title" content="High School Personal Finance Lessons | Vivid Lessons" />
+<meta property="og:description" content="Try free budgeting, credit and grocery shopping challenges, then explore the personal finance lesson catalog." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://vividlessons.com" />
 
@@ -69,7 +69,7 @@ button,input{
 }
 
 .nav-wrap{
-  position:normal;
+  position:static;
   top:0;
   z-index:100;
   backdrop-filter:blur(18px);
@@ -334,6 +334,8 @@ h1{
   gap:8px;
   transition:.2s ease;
 }
+
+a:focus-visible, button:focus-visible, summary:focus-visible{outline:3px solid #1D4ED8;outline-offset:4px;}
 
 .btn:hover{
   transform:translateY(-2px);
@@ -914,7 +916,7 @@ h2{
     </div>
 
     <div class="actions">
-      <a class="btn btn-primary" href="free-samples.html">Try Sample Module</a>
+      <a class="btn btn-primary" href="free-samples.html">Try a Free Personal Finance Demo</a>
       <a class="btn btn-secondary" href="personal-finance.html">Browse Personal Finance Modules</a>
       <a class="btn btn-secondary" href="#how-it-works">How It Works</a>
     </div>
@@ -1036,8 +1038,6 @@ h2{
 
 <div class="toast" id="toast">Copied.</div>
 
-<script src="assets/modules-data.js"></script>
-<script src="assets/module-renderer.js"></script>
 
 <script>
 document.getElementById("year").textContent = new Date().getFullYear();
@@ -1058,9 +1058,7 @@ function copyLink(path){
   }
 }
 
-window.addEventListener("DOMContentLoaded", function(){
-  renderModuleLibrary("homepage", "homepageModuleLibrary");
-});
+
 </script>
 
 </body>
