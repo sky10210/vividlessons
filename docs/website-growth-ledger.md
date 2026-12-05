@@ -14,3 +14,8 @@
 - Commits dc10297c8f5ad779483023e023253df938a7ce2e and 04effe069c967c4a14a6200c0782d3b36d4676ff; exact readback passed for both. CSP blocks network resources and form submissions, including script-failure fallback. No persistent browser storage or external fonts; system fallback may appear.
 - QA: five pure grading test vectors passed, duplicate-ID and static network/storage checks passed. Browser interaction, download and mobile QA pending; live demo URL retrieval failed. Deployment unverified. No production submissions. Existing previews unchanged; no prominent entry link until browser QA passes. Demo is a self-reported certificate, not verified credential. First-party original demonstration content; no paid listing or payment changes.
 - Next: test local browser workflow including retry and download, then link demo from free-samples.html and homepage. Consider matching/sorting in coordination with curriculum owner. Dashboard entitlement audit remains pending.
+
+## 2026-12-05 — VL-WEB-003
+- Saved and verified demo.html numerical tolerance boundary fix, commit a4209b176406321c4b5d6270556e3dad82725908. Eight extracted grading-function tests passed: 149.99, 150.01, 149.98, 150.02, 150, NaN, Infinity, string 150. Inclusive one-cent tolerance now accounts for floating-point error. No other code changed.
+- Homepage and preview source inspected; prominent demo links still absent. Browser QA remains a prerequisite for promotion. Deployment not yet verified. No student submissions, payment/access changes or paid listings.
+- Next checkpoint: local browser workflow, certificate download, retry, mobile layout, then homepage and preview links. Rights unchanged; no listing approval applicable.
